@@ -125,34 +125,34 @@ function closeDropdown() {
 
       <!-- Right: social + sign in -->
       <div class="flex items-center gap-4">
-        <a href="#" class="hover:text-white transition-colors">
+        <a
+          href="https://wa.me/2347036190471"
+          class="hover:text-white transition-colors"
+          target="_blank "
+        >
           <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24">
-            <path
-              d="M22 12c0-5.522-4.477-10-10-10S2 6.478 2 12c0 4.991 3.657 9.128 8.438 9.878v-6.987H7.898V12h2.54V9.797c0-2.506 1.492-3.89 3.777-3.89 1.094 0 2.238.195 2.238.195v2.46h-1.26c-1.243 0-1.63.771-1.63 1.562V12h2.773l-.443 2.89h-2.33v6.988C18.343 21.128 22 16.991 22 12z"
-            />
+            <i class="mb-5 fa-brands fa-whatsapp"></i>
+          </svg>
+        </a>
+        <a
+          href="https://twitter.com/ReSh0130"
+          class="hover:text-white transition-colors"
+          target="_blank "
+        >
+          <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24">
+            <i class="mb-5 fa-brands fa-twitter"></i>
+          </svg>
+        </a>
+        <!-- <a href="#" class="hover:text-white transition-colors">
+          <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24">
+            <i class="mb-5 fa-brands fa-facebook-f"></i>
           </svg>
         </a>
         <a href="#" class="hover:text-white transition-colors">
           <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24">
-            <path
-              d="M8.29 20.251c7.547 0 11.675-6.253 11.675-11.675 0-.178 0-.355-.012-.53A8.348 8.348 0 0022 5.92a8.19 8.19 0 01-2.357.646 4.118 4.118 0 001.804-2.27 8.224 8.224 0 01-2.605.996 4.107 4.107 0 00-6.993 3.743 11.65 11.65 0 01-8.457-4.287 4.106 4.106 0 001.27 5.477A4.072 4.072 0 012.8 9.713v.052a4.105 4.105 0 003.292 4.022 4.095 4.095 0 01-1.853.07 4.108 4.108 0 003.834 2.85A8.233 8.233 0 012 18.407a11.616 11.616 0 006.29 1.84"
-            />
+            <i class="mb-5 fa-brands fa-tiktok"></i>
           </svg>
-        </a>
-        <a href="#" class="hover:text-white transition-colors">
-          <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24">
-            <path
-              d="M12 2C6.477 2 2 6.477 2 12s4.477 10 10 10 10-4.477 10-10S17.523 2 12 2zm-1 14.5v-5H9V9.5h2V8c0-2 1.5-3 3-3 .854 0 1.612.064 2 .1V7h-1.5c-.5 0-1 .5-1 1v1.5H15l-.5 2h-2V16.5h-1.5z"
-            />
-          </svg>
-        </a>
-        <a href="#" class="hover:text-white transition-colors">
-          <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24">
-            <path
-              d="M19.59 6.69a4.83 4.83 0 01-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 01-2.88 2.5 2.89 2.89 0 01-2.89-2.89 2.89 2.89 0 012.89-2.89c.28 0 .54.04.79.1V9.01a6.33 6.33 0 00-.79-.05 6.34 6.34 0 00-6.34 6.34 6.34 6.34 0 006.34 6.34 6.34 6.34 0 006.33-6.34V8.69a8.18 8.18 0 004.78 1.52V6.76a4.85 4.85 0 01-1.01-.07z"
-            />
-          </svg>
-        </a>
+        </a> -->
 
         <span class="border-l border-gray-600 h-4 mx-1"></span>
 
