@@ -37,7 +37,7 @@ function handleSearch() {
       </div>
 
       <!-- Search Card Wrapper -->
-      <div class="hero-card max-w-5xl mx-auto mt-8 px-4 md:px-0">
+      <div class="hero-card max-w-6xl mx-auto mt-8 px-3 md:px-0">
         <!-- BUY / RENT Tabs — sit on top of the card, centered -->
         <div class="flex justify-center gap-2">
           <button
