@@ -17,7 +17,7 @@ function handleSearch() {
 <template>
   <div
     class="hero-bg relative min-h-[600px] bg-cover bg-center bg-no-repeat"
-    style="background-image: url(&quot;/home22.jpg&quot;)"
+    style="background-image: url(&quot;/imagehome.png&quot;)"
   >
     <!-- Overlay -->
     <div class="absolute inset-0 bg-black/40"></div>
